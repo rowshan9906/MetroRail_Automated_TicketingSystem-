@@ -19,7 +19,7 @@ This was a collaborative group academic project. My individual contributions inc
 
 - **Transaction Summary:** Implemented the functionality to track total ticket revenue and the number of passengers during a program session. Also worked on displaying the summary using a decimal conversion procedure.
 
-- **Independent Debugging:** Independently reviewed and debugged the program, identified errors, and implemented fixes to improve the overall functionality and reliability of the system.
+- **Independent Debugging:** - **Independent Debugging and Input Validation:** Independently debugged the program and improved input validation by modifying the `read_decimal` procedure to detect inputs containing no valid digits and return an error value. Added validation checks for user inputs, including hours, station numbers, passenger roles, passenger counts, recharge amounts, and menu choices. Also improved retry behavior so users are prompted again after entering invalid hours, passenger counts, roles, or recharge amounts. Restricted passenger roles to valid options (0, 1, and 2) and added an error message for invalid menu selections.
 
 ## Technologies Used
 
