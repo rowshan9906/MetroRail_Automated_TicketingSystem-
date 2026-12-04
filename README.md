@@ -1,15 +1,25 @@
 # Metro Rail Automated Ticketing System
 
-An academic project developed using 8086 Assembly Language to simulate an automated metro rail ticketing system.
+A group academic project developed using 8086 Assembly Language to simulate an automated metro rail ticketing system. The system includes balance management, destination-based fare calculation, passenger discounts, bulk ticket purchasing, and revenue tracking.
 
 ## Features
 
-- **Balance Recharge:** Allows users to recharge and view their stored balance using XOR-based encoding.
-- **Fare Calculation:** Calculates ticket fares based on the distance between selected stations.
-- **Bulk Ticket Purchase:** Supports purchasing tickets for up to five passengers using stack operations.
+- **Balance Recharge:** Allows users to recharge and view their stored balance. XOR-based encoding is used to encode and decode the stored balance.
+- **Destination-Based Fare Calculation:** Calculates ticket fares based on the distance between selected stations, using a fixed fare unit.
+- **Bulk Ticket Purchase:** Supports purchasing tickets for up to five passengers. Stack operations (PUSH and POP) are used to calculate the combined fare.
 - **Peak-Hour Surcharge:** Applies a 20% surcharge during configured peak hours (8 AM–10 AM).
-- **Passenger Discounts:** Provides a 50% discount for students and a 30% discount for senior passengers.
-- **Revenue Summary:** Tracks total revenue and passenger count during the current program session.
+- **Student/Senior Discounts:** Provides a 50% discount for students and a 30% discount for senior passengers through a separate discount procedure.
+- **Revenue Summary:** Tracks total ticket revenue and passenger count during the current program session and displays the summary through the main menu.
+
+## My Individual Contributions
+
+This was a collaborative group academic project. My individual contributions included:
+
+- **Student/Senior Discount Logic:** Implemented the discount calculation procedure using 8086 Assembly instructions. The logic applies a 50% discount for student passengers and a 30% discount for senior passengers using arithmetic operations and conditional branching.
+
+- **Transaction Summary:** Implemented the functionality to track total ticket revenue and the number of passengers during a program session. Also worked on displaying the summary using a decimal conversion procedure.
+
+- **Independent Debugging:** Independently reviewed and debugged the program, identified errors, and implemented fixes to improve the overall functionality and reliability of the system.
 
 ## Technologies Used
 
@@ -19,10 +29,10 @@ An academic project developed using 8086 Assembly Language to simulate an automa
 
 ## How to Run
 
-1. Open the `.asm` file in EMU8086.
+1. Open the `.asm` source file in EMU8086.
 2. Assemble the program.
-3. Run the program and follow the menu instructions.
+3. Run the program and follow the on-screen menu instructions.
 
 ## Project Status
 
-Academic implementation with scope for further improvements, including complete transaction logging and persistent daily records.
+Academic group project with scope for further improvements, including complete transaction logging, persistent daily records, and additional input validation.
